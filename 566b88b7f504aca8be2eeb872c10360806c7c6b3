@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "7a51fff3_5913d70c",
+        "filename": "BUILD.gn",
+        "patchSetId": 3
+      },
+      "lineNbr": 3,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2016-12-16T08:40:40Z",
+      "side": 1,
+      "message": "This is not true, I believe in this case we should copy the entire license into this as in https://fuchsia.googlesource.com/third_party/gtest/+/master/BUILD.gn",
+      "revId": "566b88b7f504aca8be2eeb872c10360806c7c6b3",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
