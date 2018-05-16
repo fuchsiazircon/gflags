@@ -1,6 +1,8 @@
 Name: gflags
 URL: https://gflags.github.io/gflags/
-Upstream git: https://github.com/gflags/gflags
+License: BSD
+License File: COPYING.txt
+Upstream Git: https://github.com/gflags/gflags
 Description:
 
 The gflags package contains a C++ library that implements commandline
