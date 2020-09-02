@@ -38,6 +38,6 @@ static_library("gflags") {
     "src/gflags_completions.cc",
     "src/gflags_reporting.cc",
   ]
+  cflags = [ "-Wno-conversion" ]
   public_configs = [ ":gflags_config" ]
-  configs += [ "//build/config:Wno-conversion" ]
 }
