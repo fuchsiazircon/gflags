@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "dfb73431_4a68b913",
+        "filename": "BUILD.gn",
+        "patchSetId": 2
+      },
+      "lineNbr": 42,
+      "author": {
+        "id": 5050
+      },
+      "writtenOn": "2020-09-02T17:23:40Z",
+      "side": 1,
+      "message": "I just realized that we should have probably used `-Wno-conversion` here to avoid dependency on //build and keep this file reusable.",
+      "revId": "722fa7ebbee6b415596c2879d916600ee43c1a90",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": true
+    }
+  ]
+}
