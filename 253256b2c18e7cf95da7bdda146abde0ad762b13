@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "key": {
+        "uuid": "4212ca62_d4350402",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 24521
+      },
+      "writtenOn": "2020-09-02T19:01:46Z",
+      "side": 1,
+      "message": "@phosek addressed your request to use cflags here instead of config, LG?",
+      "revId": "253256b2c18e7cf95da7bdda146abde0ad762b13",
+      "serverId": "ccdefb6c-23ea-33ff-848c-339fc6ca2269",
+      "unresolved": false
+    }
+  ]
+}
