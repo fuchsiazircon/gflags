@@ -39,5 +39,4 @@ static_library("gflags") {
     "src/gflags_reporting.cc",
   ]
   public_configs = [ ":gflags_config" ]
-  configs += [ "//build/config:Wno-conversion" ]
 }
