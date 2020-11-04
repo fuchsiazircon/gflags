@@ -30,6 +30,9 @@
 config("gflags_config") {
   visibility = [ ":*" ]
   include_dirs = [ "include" ]
+  cflags = [
+    "-Wno-implicit-fallthrough",
+  ]
 }
 
 static_library("gflags") {
